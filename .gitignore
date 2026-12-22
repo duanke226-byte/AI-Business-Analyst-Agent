@@ -1,0 +1,37 @@
+.env
+.env.*
+.venv/
+__pycache__/
+.pytest_cache/
+.pytest_basetemp/
+/data/
+/outputs/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.xlsx
+*.xlsb
+*.xlsm
+*.xls
+*.docx
+*.pem
+*.key
+
+# 本地临时/历史文件，不纳入正式 Git 版本
+/test_1200_rows.csv
+/PROJECT_REVIEW.md
+/src/init_db.py
+/src/seed_db.py
+/src/check_db.py
+/src/check_chat_db.py
+/src/llm_test.py
+/src/test_chat_db.py
+
+# Keep documentation template while excluding real credentials.
+!.env.example
+*.log
+*.har
+/.streamlit/secrets.toml

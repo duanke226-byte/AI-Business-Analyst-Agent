@@ -1,0 +1,197 @@
+{
+  "version": "1.0.0",
+  "profiles": {
+    "ads.single_metric": {
+      "amount_multiplier": 1
+    },
+    "ads.entity_scope": {
+      "amount_multiplier": 1
+    },
+    "ads.clarification": {
+      "requirements": {
+        "roas": {
+          "percent_columns": [
+            "ratio"
+          ],
+          "checks": [
+            "inputs",
+            "population",
+            "denominator",
+            "formula"
+          ]
+        }
+      }
+    },
+    "ads.trend": {
+      "requirements": {
+        "trend": {
+          "percent_columns": [
+            "ratio"
+          ],
+          "checks": [
+            "inputs",
+            "population",
+            "denominator",
+            "formula"
+          ]
+        },
+        "chart": {
+          "checks": [
+            "inputs",
+            "population",
+            "denominator",
+            "formula"
+          ]
+        }
+      }
+    },
+    "ads.missing_data": {},
+    "ads.comparison": {
+      "amount_multiplier": 1,
+      "requirements": {
+        "comparison": {
+          "percent_columns": [
+            "share"
+          ],
+          "checks": [
+            "inputs",
+            "population",
+            "formula"
+          ],
+          "denominator": {
+            "kind": "sum_expected_column",
+            "column": "amount"
+          }
+        }
+      }
+    },
+    "commerce.cross_table": {
+      "amount_multiplier": 1,
+      "requirements": {
+        "net": {
+          "checks": [
+            "inputs",
+            "population",
+            "join_grain",
+            "formula"
+          ]
+        }
+      }
+    },
+    "commerce.ranking": {
+      "amount_multiplier": 1,
+      "requirements": {
+        "rank": {
+          "checks": [
+            "inputs",
+            "population",
+            "ordering"
+          ]
+        }
+      }
+    },
+    "commerce.year_over_year": {
+      "amount_multiplier": 1,
+      "requirements": {
+        "growth": {
+          "percent_columns": [
+            "growth"
+          ],
+          "checks": [
+            "inputs",
+            "population",
+            "denominator",
+            "formula"
+          ]
+        }
+      }
+    },
+    "commerce.multi_dimension": {
+      "amount_multiplier": 1
+    },
+    "commerce.clarification": {
+      "amount_multiplier": 1
+    },
+    "commerce.refund_timing": {
+      "amount_multiplier": 1
+    },
+    "inventory.as_of": {},
+    "inventory.duplicate_handling": {},
+    "inventory.multi_object": {
+      "requirements": {
+        "total": {
+          "checks": [
+            "inputs",
+            "population",
+            "formula"
+          ]
+        }
+      }
+    },
+    "inventory.zero_stock": {},
+    "inventory.partial_evidence": {
+      "requirements": {
+        "turnover": {
+          "checks": [
+            "inputs",
+            "denominator"
+          ]
+        }
+      }
+    },
+    "inventory.operational_mix": {},
+    "finance.profit": {
+      "amount_multiplier": 1,
+      "requirements": {
+        "profit": {
+          "checks": [
+            "inputs",
+            "population",
+            "formula"
+          ]
+        }
+      }
+    },
+    "finance.budget": {
+      "amount_multiplier": 1,
+      "requirements": {
+        "budget": {
+          "checks": [
+            "inputs",
+            "population",
+            "formula"
+          ]
+        }
+      }
+    },
+    "finance.currency_ambiguity": {},
+    "finance.permissions": {},
+    "finance.null_budget": {
+      "amount_multiplier": 1,
+      "requirements": {
+        "variance": {
+          "checks": [
+            "inputs",
+            "population"
+          ]
+        }
+      }
+    },
+    "finance.month_over_month": {
+      "amount_multiplier": 1,
+      "requirements": {
+        "change": {
+          "percent_columns": [
+            "growth"
+          ],
+          "checks": [
+            "inputs",
+            "population",
+            "denominator",
+            "formula"
+          ]
+        }
+      }
+    }
+  }
+}

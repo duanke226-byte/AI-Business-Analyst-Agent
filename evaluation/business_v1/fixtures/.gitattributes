@@ -1,0 +1,2 @@
+# The manifests hash canonical UTF-8 bytes with LF on every platform.
+*.json text eol=lf

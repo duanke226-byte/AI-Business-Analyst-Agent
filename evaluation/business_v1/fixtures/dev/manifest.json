@@ -1,0 +1,39 @@
+{
+  "artifact_sha256": {
+    "data/ads.json": "b21abde2ba91cfdbd4cfbb2d3845170a52478f5205780c9a17afbfd7ec8c5ea8",
+    "data/commerce.json": "3ed6717425e589017d77ab51ed857632507b10c6c84ea515fd9ef5ae10691ec1",
+    "data/finance.json": "775d70e21aaa784c652bd5c9d1807a0cee3dd9cf9e0c376e0619d71633a563b1",
+    "data/inventory.json": "a67d0256e875837ccc6b0bf11773796b68414a70d099ecd3957cdd7061fb65dc",
+    "ground_truth.json": "a64f6177ad65ce060c6d8456244eda205991bab7b7c27775d199647517709245"
+  },
+  "count": 24,
+  "seed_base": 160124,
+  "semantic_groups": [
+    "AD01",
+    "AD02",
+    "AD03",
+    "AD04",
+    "AD05",
+    "AD06",
+    "CO01",
+    "CO02",
+    "CO03",
+    "CO04",
+    "CO05",
+    "CO06",
+    "IN01",
+    "IN02",
+    "IN03",
+    "IN04",
+    "IN05",
+    "IN06",
+    "FI01",
+    "FI02",
+    "FI03",
+    "FI04",
+    "FI05",
+    "FI06"
+  ],
+  "split": "dev",
+  "version": "1.6-phase1.1"
+}
