@@ -1,5 +1,12 @@
 # AI Business Analyst Agent
 
+[![Version V1.6.0](https://img.shields.io/badge/version-v1.6.0-blue)](docs/EVALUATION.md)
+[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![510 Offline Tests Passed](https://img.shields.io/badge/offline%20tests-510%20passed-brightgreen)](docs/EVALUATION.md)
+[![GitHub Actions CI](https://github.com/duanke226-byte/AI-Business-Analyst-Agent/actions/workflows/offline-tests.yml/badge.svg?branch=main)](https://github.com/duanke226-byte/AI-Business-Analyst-Agent/actions/workflows/offline-tests.yml)
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+
 A local-first analysis workbench for advertising reconciliation and other bounded business queries. It turns CSV and Excel workbooks into authorized SQLite tables, checks business scope, and keeps the executed SQL and parameters available for review.
 
 [中文说明](README.zh-CN.md) · [Synthetic demo](DEMO_GUIDE.md) · [Evaluation notes](docs/EVALUATION.md)
@@ -7,6 +14,32 @@ A local-first analysis workbench for advertising reconciliation and other bounde
 ![Synthetic Golden.xlsx workbook preflight](docs/images/synthetic-workbook-preflight.png)
 
 The screenshot shows only synthetic data. The legacy sidebar caption comes from the sealed app.
+
+## Demo
+
+These screenshots were captured from the running Streamlit app with synthetic data. The Planner demo uses scripted offline model responses. The app performs the confirmation, SQLite queries, and report generation.
+
+### Multi-product media comparison
+
+Spend and each product's share of its own total are shown side by side at the media type, outlet, and placement levels.
+
+![Synthetic comparison of two products across three media levels](docs/images/demo-media-comparison.png)
+
+### Planner confirmation and tool evidence
+
+The Planner pauses to confirm attribution scope before using a second authorized table. The execution evidence shows tool steps and the SQL they ran.
+
+![Planner asks the user to confirm attribution scope](docs/images/demo-planner-confirmation.png)
+
+[Tool steps and executed SQL](docs/images/demo-planner-evidence.png)
+
+### Analysis report and chart
+
+The saved ROI report includes the formula, its source tables, executed SQL, and ordered parameters. The separate chart view plots synthetic spend by market and exposes its query.
+
+![Synthetic spend chart with executed SQL](docs/images/demo-chart-sql.png)
+
+[Full report preview and SQL evidence](docs/images/demo-report-evidence.png)
 
 ## What it does
 
